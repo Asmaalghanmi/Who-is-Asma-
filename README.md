@@ -33,7 +33,7 @@ I work across backend development and AI, turning ideas into working systems: AP
 | **AI Expense Agent** | Chat-based agent that records expenses into Google Sheets/Excel automatically | n8n, LLMs |
 | **Design Pattern Game** | Team game applying design patterns (Adapter, Facade, and more) | Java |
 
-> More projects on the [portfolio site](https://asmaalghanmi.github.io).
+
 
 ## 🛠️ Tech Stack
 
