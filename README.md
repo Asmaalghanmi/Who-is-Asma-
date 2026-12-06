@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://asmaalghanmi.github.io">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">💼 LinkedIn</a> ·
   <a href="mailto:YOUR-EMAIL">✉️ Email</a>
 </p>
